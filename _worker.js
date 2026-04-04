@@ -26,11 +26,11 @@ const directDomains = [
     { domain: "cloudflare-ip.mofashi.ltd" },
     
     // 新增网址
-    { name: "cf-16106", domain: "cf.16106.xyz" },
-    { name: "cf-cmliu", domain: "cf.cmliu.top" },
-    { name: "cloudflare-openbsd", domain: "cloudflare.cdn.openbsd.org" },
-    { name: "cf-official-net", domain: "cdn.cloudflare.net" },
-    { name: "cf-st-tk", domain: "cf.cloudflarest.tk" }
+    { domain: "cf.16106.xyz" },
+    { domain: "cf.cmliu.top" },
+    { domain: "cloudflare.cdn.openbsd.org" },
+    { domain: "cdn.cloudflare.net" },
+    { domain: "cf.cloudflarest.tk" }
 ];
 
 
