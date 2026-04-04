@@ -24,10 +24,6 @@ const directDomains = [
     { domain: "://0sm.com" },
     { domain: "cf.090227.xyz" },
     { domain: "cloudflare-ip.mofashi.ltd" },
-    
-    // 新增网址
-    { domain: "cf.16106.xyz" },
-    { domain: "cf.cmliu.top" },
     { domain: "cloudflare.cdn.openbsd.org" },
     { domain: "cdn.cloudflare.net" },
     { domain: "cf.cloudflarest.tk" }
