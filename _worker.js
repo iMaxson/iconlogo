@@ -4,7 +4,7 @@
 
 // 默认配置
 let customPreferredIPs = [];
-let customPreferredDomains = [178v1.9688520.xyz];
+let customPreferredDomains = [];
 let epd = true;  // 启用优选域名
 let epi = true;  // 启用优选IP
 let egi = true;  // 启用GitHub优选
