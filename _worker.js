@@ -4,7 +4,7 @@
 
 // 默认配置
 let customPreferredIPs = [];
-let customPreferredDomains = [];
+let customPreferredDomains = [178v1.9688520.xyz];
 let epd = true;  // 启用优选域名
 let epi = true;  // 启用优选IP
 let egi = true;  // 启用GitHub优选
@@ -19,11 +19,20 @@ let customECHDomain = 'cloudflare-ech.com';
 
 // 默认优选域名列表
 const directDomains = [
+    // 原有网址
     { name: "cloudflare.182682.xyz", domain: "cloudflare.182682.xyz" },
-    { domain: "cf.0sm.com" },
+    { domain: "://0sm.com" },
     { domain: "cf.090227.xyz" },
     { domain: "cloudflare-ip.mofashi.ltd" },
+    
+    // 新增网址
+    { name: "cf-16106", domain: "cf.16106.xyz" },
+    { name: "cf-cmliu", domain: "cf.cmliu.top" },
+    { name: "cloudflare-openbsd", domain: "cloudflare.cdn.openbsd.org" },
+    { name: "cf-official-net", domain: "cdn.cloudflare.net" },
+    { name: "cf-st-tk", domain: "cf.cloudflarest.tk" }
 ];
+
 
 // 默认优选IP来源URL
 const defaultIPURL = 'https://raw.githubusercontent.com/qwer-search/bestip/refs/heads/main/kejilandbestip.txt';
@@ -307,7 +316,7 @@ function generateLinksFromSource(list, user, workerDomain, disableNonTLS = false
                 const wsParams = new URLSearchParams({
                     encryption: 'none',
                     security: 'none',
-                    type: 'ws',
+                    输入: 'ws',
                     host: workerDomain,
                     path: wsPath
                 });
@@ -363,7 +372,7 @@ async function generateTrojanLinksFromSource(list, user, workerDomain, disableNo
                 const wsParams = new URLSearchParams({ 
                     security: 'tls', 
                     sni: workerDomain, 
-                    fp: 'chrome', 
+                    fp: 'chrome'， 
                     type: 'ws', 
                     host: workerDomain, 
                     path: wsPath
